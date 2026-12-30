@@ -1,0 +1,229 @@
+<!-- 
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mental Health Score Predictor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Mental Health Score Predictor</h1>
+
+        <p>Enter your daily lifestyle information</p>
+
+        <form id="predictionForm">
+
+            <label>Age</label>
+            <input type="number" id="age" required>
+
+            <label>Gender</label>
+            <select id="gender">
+                <option>Female</option>
+                <option>Male</option>
+                <option>Other</option>
+            </select>
+
+            <label>Country</label>
+            <input type="text" id="country" value="India">
+
+            <label>Academic Level</label>
+            <input type="text" id="academic" placeholder="Undergraduate">
+
+            <label>Most Used Platform</label>
+            <input type="text" id="platform" placeholder="Instagram">
+
+            <label>Purpose of Use</label>
+            <input type="text" id="purpose" placeholder="Entertainment">
+
+            <label>Average Daily Usage Hours</label>
+            <input type="number" id="usage" step="0.1" required>
+
+            <label>Daily Unlocks</label>
+            <input type="number" id="unlocks" required>
+
+            <label>Study Hours</label>
+            <input type="number" id="study" step="0.1" required>
+
+            <label>Physical Activity Hours</label>
+            <input type="number" id="activity" step="0.1" required>
+
+            <label>Sleep Hours Per Night</label>
+            <input type="number" id="sleep" step="0.1" required>
+
+            <label>Stress Level</label>
+            <select id="stress">
+                <option>Low</option>
+                <option>Medium</option>
+                <option>High</option>
+                <option>Very High</option>
+            </select>
+
+            <button type="submit">Predict Score</button>
+
+        </form>
+
+        <div id="result"></div>
+
+        <p class="note">
+            Educational demonstration only. Not a medical assessment.
+        </p>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html> -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mental Health Score Predictor</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h2>MindTrack AI</h2>
+        <p>Lifestyle Pattern Prediction Dashboard</p>
+    </header>
+
+    <main class="container">
+
+        <section class="intro">
+            <h1>Understand Your Lifestyle Patterns</h1>
+
+            <p>
+                Enter your daily lifestyle information
+                to generate an educational ML prediction.
+            </p>
+        </section>
+
+        <section class="form-card">
+
+            <h2>User Information</h2>
+
+            <form id="predictionForm">
+
+                <div class="form-grid">
+
+                    <div>
+                        <label>Age</label>
+                        <input type="number" id="age"
+                               min="1" max="120" required>
+                    </div>
+
+                    <div>
+                        <label>Gender</label>
+                        <select id="gender">
+                            <option>Female</option>
+                            <option>Male</option>
+                            <option>Other</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label>Country</label>
+                        <input type="text" id="country"
+                               value="India" required>
+                    </div>
+
+                    <div>
+                        <label>Academic Level</label>
+                        <input type="text" id="academic"
+                               placeholder="Undergraduate" required>
+                    </div>
+
+                    <div>
+                        <label>Most Used Platform</label>
+                        <input type="text" id="platform"
+                               placeholder="Instagram" required>
+                    </div>
+
+                    <div>
+                        <label>Purpose of Use</label>
+                        <input type="text" id="purpose"
+                               placeholder="Entertainment" required>
+                    </div>
+
+                    <div>
+                        <label>Daily Usage Hours</label>
+                        <input type="number" id="usage"
+                               min="0" max="24" step="0.1" required>
+                    </div>
+
+                    <div>
+                        <label>Daily Unlocks</label>
+                        <input type="number" id="unlocks"
+                               min="0" required>
+                    </div>
+
+                    <div>
+                        <label>Study Hours</label>
+                        <input type="number" id="study"
+                               min="0" max="24" step="0.1" required>
+                    </div>
+
+                    <div>
+                        <label>Physical Activity Hours</label>
+                        <input type="number" id="activity"
+                               min="0" max="24" step="0.1" required>
+                    </div>
+
+                    <div>
+                        <label>Sleep Hours</label>
+                        <input type="number" id="sleep"
+                               min="0" max="24" step="0.1" required>
+                    </div>
+
+                    <div>
+                        <label>Stress Level</label>
+                        <select id="stress">
+                            <option>Low</option>
+                            <option>Medium</option>
+                            <option>High</option>
+                            <option>Very High</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <button type="submit" id="predictBtn">
+                    Generate Prediction
+                </button>
+
+            </form>
+
+        </section>
+
+        <section class="result-card">
+
+            <h2>Prediction Result</h2>
+
+            <div id="result">
+                Your prediction will appear here.
+            </div>
+
+        </section>
+
+        <footer>
+            Educational project only. This prediction is not
+            a medical diagnosis or clinically validated assessment.
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
